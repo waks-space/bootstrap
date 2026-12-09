@@ -1,0 +1,54 @@
+# ramani: main/pyproject.toml
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
+
+[project]
+name = "bootstrap6"
+version = "6.0.0a2"
+description = "Bootstrap 6's Sass source files, packaged for PyPI: get their path with one function and import only the parts you need."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE", "LICENSE-bootstrap"]
+authors = [{ name = "Kevin Wasike Wakhisi", email = "kevin@kvnwaks.me" }]
+maintainers = [{ name = "Kevin Wasike Wakhisi", email = "kevin@kvnwaks.me" }]
+requires-python = ">=3.13"
+keywords = [
+    "kvnwaks",
+    "python-package",
+    "bootstrap",
+    "bootstrap6",
+    "sass",
+    "scss",
+    "css",
+    "front-end",
+    "vendoring",
+    "cli",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
+    "Topic :: Software Development",
+    "Topic :: Utilities",
+]
+dependencies = []
+
+[project.scripts]
+bootstrap6 = "bootstrap6:main"
+
+# [project.optional-dependencies]
+# icons = ["bootstrap-icons>=1.13.2"]
+
+[project.urls]
+Repository = "https://github.com/kvnwaks/bootstrap.git"
+Upstream = "https://github.com/twbs/bootstrap"
+
+# [tool.uv.sources]
+# bootstrap-icons = { workspace = true }
