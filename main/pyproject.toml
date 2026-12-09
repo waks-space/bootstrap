@@ -5,29 +5,38 @@ build-backend = "uv_build"
 
 [project]
 name = "bootstrap6"
-version = "6.0.0a2"
-description = "Bootstrap 6's Sass source files, packaged for PyPI: get their path with one function and import only the parts you need."
+version = "6.0.0a2.post1"
+description = "Bootstrap 6's Sass, compiled CSS and JavaScript, packaged for PyPI: get their paths with a few functions and import only the parts you need."
 readme = "README.md"
 license = "MIT"
-license-files = ["LICENSE", "LICENSE-bootstrap"]
+license-files = [
+    "LICENSE",
+    "src/bootstrap6/vendor/LICENSE",
+    "src/bootstrap6/vendor/floating-ui/LICENSE",
+    "src/bootstrap6/vendor/vanilla-calendar-pro/LICENSE",
+]
 authors = [{ name = "Kevin Wasike Wakhisi", email = "kevin@kvnwaks.me" }]
 maintainers = [{ name = "Kevin Wasike Wakhisi", email = "kevin@kvnwaks.me" }]
 requires-python = ">=3.13"
 keywords = [
-    "kvnwaks",
+    "waks-space",
     "python-package",
     "bootstrap",
     "bootstrap6",
     "sass",
     "scss",
     "css",
+    "javascript",
     "front-end",
+    "static-files",
+    "django",
     "vendoring",
     "cli",
 ]
 classifiers = [
     "Development Status :: 3 - Alpha",
     "Environment :: Console",
+    "Environment :: Web Environment",
     "Intended Audience :: Developers",
     "Operating System :: OS Independent",
     "Programming Language :: Python :: 3",
@@ -35,20 +44,22 @@ classifiers = [
     "Programming Language :: Python :: 3.13",
     "Programming Language :: Python :: 3.14",
     "Programming Language :: Python :: 3.15",
+    "Topic :: Internet :: WWW/HTTP",
     "Topic :: Software Development",
     "Topic :: Utilities",
+    "Typing :: Typed",
 ]
 dependencies = []
 
 [project.scripts]
 bootstrap6 = "bootstrap6:main"
 
-# [project.optional-dependencies]
-# icons = ["bootstrap-icons>=1.13.2"]
+[project.optional-dependencies]
+icons = ["bootstrap-icons>=1.13.2"]
 
 [project.urls]
-Repository = "https://github.com/kvnwaks/bootstrap.git"
+Repository = "https://github.com/waks-space/bootstrap.git"
 Upstream = "https://github.com/twbs/bootstrap"
 
-# [tool.uv.sources]
-# bootstrap-icons = { workspace = true }
+[tool.uv.sources]
+bootstrap-icons = { workspace = true }

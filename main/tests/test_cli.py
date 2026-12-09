@@ -1,15 +1,19 @@
 # ramani: main/tests/test_cli.py
-"""The command line: print the Sass folder, or the versions."""
+"""The command line: print a vendored folder, or the versions."""
 
 import pytest
 
-from bootstrap6 import BOOTSTRAP_VERSION, scss_path
+from bootstrap6 import BOOTSTRAP_VERSION, Folder, folder
 from bootstrap6.cli import main
 
 
-def test_prints_the_scss_folder(capsys):
-    assert main([]) == 0
-    assert capsys.readouterr().out.strip() == str(scss_path())
+@pytest.mark.parametrize(
+    ("args", "expected"),
+    [([], Folder.SCSS), (["floating-ui"], Folder.FLOATING_UI)],
+)
+def test_prints_the_folder_asked_for(args, expected, capsys):
+    assert main(args) == 0
+    assert capsys.readouterr().out.strip() == str(folder(expected))
 
 
 def test_version_names_both_versions(capsys):
