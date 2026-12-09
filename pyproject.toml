@@ -13,13 +13,13 @@ dev = [
 [tool.uv]
 preview-features = ["format-command", "check-command"]
 
-# Keep Bootstrap's Sass files exactly as upstream shipped them.
+# Keep the vendored files exactly as upstream shipped them.
 [tool.ramani]
 ignore-dir = ["vendor"]
 
 [tool.pytest.ini_options]
-pythonpath = ["main/src"] #? does this need to change now that it is a monorepo
-testpaths = ["main/tests"]
+pythonpath = ["main/src", "icons/src"]
+testpaths = ["main/tests", "icons/tests"]
 
 [[tool.uv.index]]
 name = "testpypi"

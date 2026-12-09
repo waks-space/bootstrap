@@ -3,7 +3,7 @@
 
 import argparse
 
-from .paths import BOOTSTRAP_VERSION, scss_path
+from .paths import BOOTSTRAP_VERSION, Folder, folder
 
 
 def _version() -> str:
@@ -11,7 +11,7 @@ def _version() -> str:
 
     Examples::
 
-        _version()  # "6.0.0a2"
+        _version()  # "6.0.0a2.post1"
     """
     from importlib.metadata import (
         PackageNotFoundError,
@@ -28,8 +28,16 @@ def _parser() -> argparse.ArgumentParser:
     """Build the argument parser."""
     p = argparse.ArgumentParser(
         prog="bootstrap6",
-        description="Print the folder holding Bootstrap 6's Sass files, ready to use as a Sass load path.",
+        description="Print the folder holding Bootstrap 6's Sass files, or another vendored folder.",
         epilog='example: sass --load-path "$(bootstrap6)" custom.scss custom.css',
+    )
+    p.add_argument(
+        "folder",
+        nargs="?",
+        type=Folder,
+        choices=list(Folder),
+        default=Folder.SCSS,
+        help="which folder to print (default: %(default)s)",
     )
     p.add_argument(
         "-V",
@@ -46,7 +54,8 @@ def main(argv: list[str] | None = None) -> int:
     Examples::
 
         main([])  # prints ".../site-packages/bootstrap6/vendor/scss", returns 0
+        main(["css"])  # prints ".../site-packages/bootstrap6/vendor/css", returns 0
     """
-    _parser().parse_args(argv)
-    print(scss_path())
+    args = _parser().parse_args(argv)
+    print(folder(args.folder))
     return 0
