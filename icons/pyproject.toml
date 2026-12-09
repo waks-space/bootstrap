@@ -1,0 +1,56 @@
+# ramani: icons/pyproject.toml
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
+
+[project]
+name = "bootstrap-icons"
+version = "1.13.2"
+description = "Bootstrap Icons' SVGs, sprite and icon font, packaged for PyPI: get their paths with a few functions."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE", "src/bootstrap_icons/vendor/LICENSE"]
+authors = [{ name = "Kevin Wasike Wakhisi", email = "kevin@kvnwaks.me" }]
+maintainers = [{ name = "Kevin Wasike Wakhisi", email = "kevin@kvnwaks.me" }]
+requires-python = ">=3.13"
+keywords = [
+    "waks-space",
+    "python-package",
+    "bootstrap",
+    "bootstrap-icons",
+    "icons",
+    "svg",
+    "icon-font",
+    "sprite",
+    "css",
+    "front-end",
+    "static-files",
+    "django",
+    "vendoring",
+    "cli",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Environment :: Web Environment",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
+    "Topic :: Internet :: WWW/HTTP",
+    "Topic :: Multimedia :: Graphics",
+    "Topic :: Software Development",
+    "Topic :: Utilities",
+    "Typing :: Typed",
+]
+dependencies = []
+
+[project.scripts]
+bootstrap-icons = "bootstrap_icons:main"
+
+[project.urls]
+Repository = "https://github.com/waks-space/bootstrap.git"
+Upstream = "https://github.com/twbs/icons"
