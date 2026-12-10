@@ -1,4 +1,4 @@
-# ramani: main/src/bootstrap6/paths.py
+# ramani: core/src/bootstrap6/paths.py
 """Where the bundled Bootstrap files live.
 
 Bootstrap is Copyright 2011-2026 The Bootstrap Authors, used under the MIT

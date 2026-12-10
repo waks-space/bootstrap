@@ -36,7 +36,7 @@ source = { editable = "icons" }
 [[package]]
 name = "bootstrap6"
 version = "6.0.0a2.post1"
-source = { editable = "main" }
+source = { editable = "core" }
 
 [package.optional-dependencies]
 icons = [

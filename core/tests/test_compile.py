@@ -1,4 +1,4 @@
-# ramani: main/tests/test_compile.py
+# ramani: core/tests/test_compile.py
 """Compile the bundled Sass with Dart Sass (via sass-embedded) as a real-world check."""
 
 from sass_embedded import compile_file

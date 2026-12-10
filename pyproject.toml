@@ -1,6 +1,6 @@
 # ramani: pyproject.toml
 [tool.uv.workspace]
-members = ["main", "icons"]
+members = ["core", "icons"]
 
 [dependency-groups]
 dev = [
@@ -18,8 +18,8 @@ preview-features = ["format-command", "check-command"]
 ignore-dir = ["vendor"]
 
 [tool.pytest.ini_options]
-pythonpath = ["main/src", "icons/src"]
-testpaths = ["main/tests", "icons/tests"]
+pythonpath = ["core/src", "icons/src"]
+testpaths = ["core/tests", "icons/tests"]
 
 [[tool.uv.index]]
 name = "testpypi"

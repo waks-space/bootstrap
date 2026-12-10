@@ -1,4 +1,4 @@
-# ramani: main/tests/test_paths.py
+# ramani: core/tests/test_paths.py
 from importlib.util import find_spec
 from itertools import product
 from pathlib import Path

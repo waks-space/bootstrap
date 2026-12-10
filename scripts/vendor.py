@@ -6,7 +6,7 @@ everyone else just installs or clones.
 
 Examples::
 
-    npm install --prefix main/.tmp bootstrap@6.0.0-alpha.2
+    npm install --prefix core/.tmp bootstrap@6.0.0-alpha.2
     npm install --prefix icons/.tmp bootstrap-icons@1.13.2
     uv run scripts/vendor.py          # both packages
     uv run scripts/vendor.py icons    # just one
@@ -51,7 +51,7 @@ class Rule:
 # in dist/ (bundled or not) and js/dist/ (one ES module per component); the
 # TypeScript sources and type declarations are left out.
 PLANS: dict[str, tuple[Rule, ...]] = {
-    "main": (
+    "core": (
         Rule("bootstrap", "scss/**/*", "scss"),
         Rule("bootstrap", "dist/css/*", "css"),
         Rule("bootstrap", "dist/js/*", "js"),

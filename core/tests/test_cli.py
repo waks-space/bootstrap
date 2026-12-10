@@ -1,4 +1,4 @@
-# ramani: main/tests/test_cli.py
+# ramani: core/tests/test_cli.py
 """The command line: print a vendored folder, or the versions."""
 
 import pytest

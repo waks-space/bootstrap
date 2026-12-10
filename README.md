@@ -32,7 +32,7 @@
 
 | Package                     | You get                                       | Bundles                                                            |
 | --------------------------- | --------------------------------------------- | ------------------------------------------------------------------ |
-| [`bootstrap6`](main/)       | Bootstrap's Sass, compiled CSS and JavaScript | Bootstrap 6.0.0-alpha.2, with Floating UI and Vanilla Calendar Pro |
+| [`bootstrap6`](core/)       | Bootstrap's Sass, compiled CSS and JavaScript | Bootstrap 6.0.0-alpha.2, with Floating UI and Vanilla Calendar Pro |
 | [`bootstrap-icons`](icons/) | The SVGs, the sprite and the icon font        | Bootstrap Icons 1.13.2                                             |
 
 Versions follow the npm packages, so Bootstrap `6.0.0-alpha.2` is `6.0.0a2`. A fix to the packaging alone adds `.post1`, `.post2` and so on.
@@ -52,12 +52,12 @@ bootstrap6.css_path()            # bootstrap.min.css
 bootstrap_icons.sprite_path()    # every icon in one SVG
 ```
 
-Each package's README has the details: [bootstrap6](main/README.md) and [bootstrap-icons](icons/README.md).
+Each package's README has the details: [bootstrap6](core/README.md) and [bootstrap-icons](icons/README.md).
 
 ## Layout
 
 ```text
-main/            the bootstrap6 package
+core/            the bootstrap6 package
   src/bootstrap6/
     paths.py     the functions that return paths
     vendor/      Bootstrap's files, unmodified, with their licenses
@@ -81,9 +81,9 @@ uv run pytest
 Maintainers refresh the vendored files from npm (the `.tmp` folders are git-ignored):
 
 ```bash
-npm install --prefix main/.tmp bootstrap@6.0.0-alpha.2
+npm install --prefix core/.tmp bootstrap@6.0.0-alpha.2
 npm install --prefix icons/.tmp bootstrap-icons@1.13.2
-uv run scripts/vendor.py          # or name one package: main, icons
+uv run scripts/vendor.py          # or name one package: core, icons
 ```
 
 ## Releasing
@@ -99,10 +99,10 @@ The vendored files belong to their authors, are bundled unmodified, and keep the
 
 | Project                                               | By                       | License                                                        |
 | ----------------------------------------------------- | ------------------------ | -------------------------------------------------------------- |
-| [Bootstrap](https://github.com/twbs/bootstrap)        | The Bootstrap Authors    | [MIT](main/src/bootstrap6/vendor/LICENSE)                      |
+| [Bootstrap](https://github.com/twbs/bootstrap)        | The Bootstrap Authors    | [MIT](core/src/bootstrap6/vendor/LICENSE)                      |
 | [Bootstrap Icons](https://github.com/twbs/icons)      | The Bootstrap Authors    | [MIT](icons/src/bootstrap_icons/vendor/LICENSE)                |
-| [Floating UI](https://floating-ui.com/)               | Floating UI contributors | [MIT](main/src/bootstrap6/vendor/floating-ui/LICENSE)          |
-| [Vanilla Calendar Pro](https://vanilla-calendar.pro/) | Yury Uvarov              | [MIT](main/src/bootstrap6/vendor/vanilla-calendar-pro/LICENSE) |
+| [Floating UI](https://floating-ui.com/)               | Floating UI contributors | [MIT](core/src/bootstrap6/vendor/floating-ui/LICENSE)          |
+| [Vanilla Calendar Pro](https://vanilla-calendar.pro/) | Yury Uvarov              | [MIT](core/src/bootstrap6/vendor/vanilla-calendar-pro/LICENSE) |
 
 These packages are independent and unofficial, not affiliated with, sponsored by or endorsed by any of those projects.
 

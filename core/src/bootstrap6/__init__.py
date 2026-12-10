@@ -1,4 +1,4 @@
-# ramani: main/src/bootstrap6/__init__.py
+# ramani: core/src/bootstrap6/__init__.py
 """bootstrap6: Bootstrap 6's Sass, compiled CSS and JavaScript, packaged for PyPI."""
 
 from .cli import main

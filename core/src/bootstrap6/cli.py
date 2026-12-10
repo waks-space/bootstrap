@@ -1,4 +1,4 @@
-# ramani: main/src/bootstrap6/cli.py
+# ramani: core/src/bootstrap6/cli.py
 """Command-line interface."""
 
 import argparse

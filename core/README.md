@@ -1,4 +1,4 @@
-<!-- ramani: main/README.md -->
+<!-- ramani: core/README.md -->
 <h1 align="center">bootstrap6</h1>
 
 <p align="center">
@@ -178,8 +178,8 @@ uv run pytest
 Maintainers refresh the files from npm, then check that `BOOTSTRAP_VERSION` in `paths.py` and `version` in `pyproject.toml` still match:
 
 ```bash
-npm install --prefix main/.tmp bootstrap@6.0.0-alpha.2   # also installs its two peer libraries
-uv run scripts/vendor.py main
+npm install --prefix core/.tmp bootstrap@6.0.0-alpha.2   # also installs its two peer libraries
+uv run scripts/vendor.py core
 ```
 
 ## Credits
@@ -188,9 +188,9 @@ All of the files in `src/bootstrap6/vendor/` belong to their authors, are bundle
 
 | Project                                                        | By                       | License                                                                                                          |
 | -------------------------------------------------------------- | ------------------------ | ---------------------------------------------------------------------------------------------------------------- |
-| [Bootstrap](https://github.com/twbs/bootstrap) (Sass, CSS, JS) | The Bootstrap Authors    | [MIT](https://github.com/waks-space/bootstrap/blob/main/main/src/bootstrap6/vendor/LICENSE)                      |
-| [Floating UI](https://floating-ui.com/)                        | Floating UI contributors | [MIT](https://github.com/waks-space/bootstrap/blob/main/main/src/bootstrap6/vendor/floating-ui/LICENSE)          |
-| [Vanilla Calendar Pro](https://vanilla-calendar.pro/)          | Yury Uvarov              | [MIT](https://github.com/waks-space/bootstrap/blob/main/main/src/bootstrap6/vendor/vanilla-calendar-pro/LICENSE) |
+| [Bootstrap](https://github.com/twbs/bootstrap) (Sass, CSS, JS) | The Bootstrap Authors    | [MIT](https://github.com/waks-space/bootstrap/blob/main/core/src/bootstrap6/vendor/LICENSE)                      |
+| [Floating UI](https://floating-ui.com/)                        | Floating UI contributors | [MIT](https://github.com/waks-space/bootstrap/blob/main/core/src/bootstrap6/vendor/floating-ui/LICENSE)          |
+| [Vanilla Calendar Pro](https://vanilla-calendar.pro/)          | Yury Uvarov              | [MIT](https://github.com/waks-space/bootstrap/blob/main/core/src/bootstrap6/vendor/vanilla-calendar-pro/LICENSE) |
 
 The licenses are installed beside the files and listed in the package's license metadata. Bootstrap's own copyright banner stays in its CSS and JS, and the bundle contains the code of all three projects. bootstrap6 is an independent, unofficial packaging, not affiliated with, sponsored by or endorsed by any of them.
 
