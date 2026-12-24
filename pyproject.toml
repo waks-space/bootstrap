@@ -6,7 +6,7 @@ members = ["core", "icons"]
 dev = [
     "pytest>=9.2.0",
     "pre-commit>=4.7.0",
-    "ramani>=0.1.1",
+    "ramani>=0.1.2",
     "sass-embedded>=0.1.5",
 ]
 
